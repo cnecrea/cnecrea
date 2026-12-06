@@ -12,28 +12,28 @@ Sunt **Ciprian Nicolae**, lucrez în securitate cibernetică și sunt pasionat d
 <!-- DASHBOARD_START -->
 ## 📈 Statistici integrări
 
-<sub>Ultima actualizare: 05.12.2026 19:10 (automat, zilnic)</sub>
+<sub>Ultima actualizare: 06.12.2026 19:13 (automat, zilnic)</sub>
 
 | Integrare | Versiune | ⭐ Stars | 📥 Instalări | 👁 Vizitatori (14z) | 🔄 Clone (14z) |
 |:----------|:--------:|:--------:|:------------:|:-------------------:|:--------------:|
-| [Curs BNR](https://github.com/cnecrea/cursbnr) | `1.4.0` | 26 | 4.3k | 12 | 127 |
-| [E-bloc România](https://github.com/cnecrea/e-bloc.ro) | `1.6.1` | 25 | 4.4k | 23 | 122 |
-| [E.ON România](https://github.com/cnecrea/eonromania) | `4.1.8` | 56 | 6.5k | 52 | 188 |
+| [Curs BNR](https://github.com/cnecrea/cursbnr) | `1.4.0` | 26 | 4.3k | 12 | 117 |
+| [E-bloc România](https://github.com/cnecrea/e-bloc.ro) | `1.6.1` | 26 | 4.4k | 26 | 127 |
+| [E.ON România](https://github.com/cnecrea/eonromania) | `4.1.8` | 56 | 6.5k | 50 | 192 |
 | [~~CNAIR eRovinieta~~](https://github.com/cnecrea/erovinieta) | `2.10.3` | 41 | 4.0k | 0 | 0 |
-| [CNAIR eToll](https://github.com/cnecrea/tollro) | `1.1.1` | 8 | 836 | 41 | 107 |
-| [DIGI România](https://github.com/cnecrea/digi) | `1.0.1` | 2 | 774 | 25 | 96 |
-| [Hidroelectrica](https://github.com/cnecrea/hidroelectrica) | `3.8.6` | 108 | 5.4k | 81 | 182 |
-| [Manager de flotă](https://github.com/cnecrea/fleet) | `1.5.4` | 1 | 4.2k | 5 | 110 |
-| [MyElectrica](https://github.com/cnecrea/myelectrica) | `2.9.5` | 24 | 5.3k | 26 | 133 |
-| [MyENGIE](https://github.com/cnecrea/myengie) | `1.5.9` | 11 | 3.8k | 20 | 153 |
-| [Nova Power & Gas](https://github.com/cnecrea/vreaulanova) | `2.0.1` | 2 | 5.3k | 5 | 108 |
-| [OPCOM](https://github.com/cnecrea/opcom) | `2.2.5` | 8 | 4.8k | 45 | 108 |
-| [Pago Plătește](https://github.com/cnecrea/pagoplateste) | `1.4.7` | 9 | 3.9k | 17 | 113 |
-| [Rețele Electrice](https://github.com/cnecrea/reteleelectrice) | `1.1.8` | 9 | 3.4k | 29 | 95 |
-| [SMS.to](https://github.com/cnecrea/smsto) | `2.0.2` | 4 | 3.7k | 10 | 109 |
-| [Vehicule](https://github.com/cnecrea/vehicule) | `2.3.6` | 21 | 6.9k | 23 | 114 |
+| [CNAIR eToll](https://github.com/cnecrea/tollro) | `1.1.1` | 8 | 841 | 39 | 107 |
+| [DIGI România](https://github.com/cnecrea/digi) | `1.0.1` | 3 | 791 | 28 | 95 |
+| [Hidroelectrica](https://github.com/cnecrea/hidroelectrica) | `3.8.6` | 108 | 5.4k | 85 | 186 |
+| [Manager de flotă](https://github.com/cnecrea/fleet) | `1.5.4` | 2 | 4.3k | 7 | 102 |
+| [MyElectrica](https://github.com/cnecrea/myelectrica) | `2.9.5` | 24 | 5.3k | 28 | 133 |
+| [MyENGIE](https://github.com/cnecrea/myengie) | `1.5.9` | 12 | 3.8k | 27 | 143 |
+| [Nova Power & Gas](https://github.com/cnecrea/vreaulanova) | `2.0.1` | 2 | 5.3k | 5 | 120 |
+| [OPCOM](https://github.com/cnecrea/opcom) | `2.2.5` | 8 | 4.8k | 44 | 111 |
+| [Pago Plătește](https://github.com/cnecrea/pagoplateste) | `1.4.7` | 9 | 3.9k | 16 | 121 |
+| [Rețele Electrice](https://github.com/cnecrea/reteleelectrice) | `1.1.8` | 10 | 3.5k | 29 | 105 |
+| [SMS.to](https://github.com/cnecrea/smsto) | `2.0.2` | 4 | 3.8k | 13 | 112 |
+| [Vehicule](https://github.com/cnecrea/vehicule) | `2.3.6` | 22 | 6.9k | 25 | 120 |
 | [Vehicule Card](https://github.com/cnecrea/vehicule-card) | `1.3.0` | 7 | 2.7k | 0 | 0 |
-| **TOTAL** | | **362** | **70.3k** | **414** | **1865** |
+| **TOTAL** | | **368** | **70.5k** | **434** | **1891** |
 
 <sub>📈 Datele se actualizează zilnic prin GitHub Actions. Vizitatori/Clone = ultimele 14 zile (limită API GitHub). Toate integrările sunt disponibile prin <a href="https://hacs.xyz/">HACS</a> (Custom repositories).</sub>
 <!-- DASHBOARD_END -->
